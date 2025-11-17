@@ -1,6 +1,6 @@
 # Java Learning Journey 🚀
 
-A collection of Java programs and projects I created while learning Java fundamentals through the [BroCode Java Course](https://www.youtube.com/watch?v=xk4_1vDrzzo) and other resources.
+A collection of Java programs and projects I created while learning Java fundamentals through the [BroCode Java Course](https://youtu.be/xTtL8E4LzTQ?si=r4WLQkAaKgE6NH7L) and other resources.
 
 ## 📚 What I Learned
 
